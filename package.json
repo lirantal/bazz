@@ -1,7 +1,7 @@
 {
   "name": "bazz",
-  "version": "0.0.0-development",
-  "description": "📬 effortless remote push notifications for the CLI",
+  "version": "1.0.9",
+  "description": "\ud83d\udcec effortless remote push notifications for the CLI",
   "bin": {
     "bazz": "./bin/bazz.js"
   },
@@ -46,8 +46,8 @@
     "pre-git": "^3.16.0",
     "standard": "^10.0.2",
     "semantic-release": "25.0.9",
-    "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/changelog-github": "0.7.0",
+    "@changesets/cli": "2.31.0",
     "markdownlint-cli": "0.49.1"
   },
   "jest": {
