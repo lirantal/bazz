@@ -1,7 +1,7 @@
 {
   "name": "bazz",
-  "version": "0.0.0-development",
-  "description": "📬 effortless remote push notifications for the CLI",
+  "version": "1.0.9",
+  "description": "\ud83d\udcec effortless remote push notifications for the CLI",
   "bin": {
     "bazz": "./bin/bazz.js"
   },
