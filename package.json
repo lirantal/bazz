@@ -45,7 +45,7 @@
     "opn-cli": "^5.0.0",
     "pre-git": "^3.16.0",
     "standard": "^10.0.2",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "@changesets/changelog-github": "0.7.0",
     "@changesets/cli": "2.31.1",
     "markdownlint-cli": "0.50.0"
